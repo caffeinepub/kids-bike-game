@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+
+        /* Sky blue background */
+        --background: 0.88 0.08 230;
+        --foreground: 0.2 0.05 260;
+
+        --card: 0.98 0.01 230;
+        --card-foreground: 0.2 0.05 260;
+
+        --popover: 0.98 0.01 230;
+        --popover-foreground: 0.2 0.05 260;
+
+        /* Sunny yellow primary */
+        --primary: 0.85 0.18 90;
+        --primary-foreground: 0.2 0.05 60;
+
+        /* Grass green secondary */
+        --secondary: 0.72 0.18 145;
+        --secondary-foreground: 0.98 0 0;
+
+        --muted: 0.92 0.04 230;
+        --muted-foreground: 0.5 0.05 230;
+
+        /* Cherry red accent */
+        --accent: 0.62 0.22 25;
+        --accent-foreground: 0.98 0 0;
+
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+
+        --border: 0.85 0.06 230;
+        --input: 0.85 0.06 230;
+        --ring: 0.85 0.18 90;
+
+        --chart-1: 0.85 0.18 90;
+        --chart-2: 0.72 0.18 145;
+        --chart-3: 0.62 0.22 25;
+        --chart-4: 0.65 0.2 260;
+        --chart-5: 0.75 0.15 180;
+
+        --sidebar: 0.95 0.04 230;
+        --sidebar-foreground: 0.2 0.05 260;
+        --sidebar-primary: 0.85 0.18 90;
+        --sidebar-primary-foreground: 0.2 0.05 60;
+        --sidebar-accent: 0.72 0.18 145;
+        --sidebar-accent-foreground: 0.98 0 0;
+        --sidebar-border: 0.85 0.06 230;
+        --sidebar-ring: 0.85 0.18 90;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Nunito', 'Comic Sans MS', cursive, sans-serif;
+        overflow: hidden;
+    }
+}
+
+@layer utilities {
+    .game-btn {
+        font-family: 'Nunito', cursive, sans-serif;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        text-shadow: 0 2px 0 rgba(0,0,0,0.2);
+        box-shadow: 0 6px 0 rgba(0,0,0,0.25), 0 8px 16px rgba(0,0,0,0.15);
+        transition: transform 0.1s, box-shadow 0.1s;
+    }
+    .game-btn:active {
+        transform: translateY(4px);
+        box-shadow: 0 2px 0 rgba(0,0,0,0.25), 0 4px 8px rgba(0,0,0,0.15);
+    }
+    .score-badge {
+        font-family: 'Nunito', cursive, sans-serif;
+        font-weight: 900;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    .bounce-in {
+        animation: bounceIn 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    @keyframes bounceIn {
+        0% { transform: scale(0.3); opacity: 0; }
+        50% { transform: scale(1.1); opacity: 1; }
+        70% { transform: scale(0.9); }
+        100% { transform: scale(1); }
+    }
+    .wiggle {
+        animation: wiggle 0.5s ease-in-out;
+    }
+    @keyframes wiggle {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-5deg); }
+        75% { transform: rotate(5deg); }
+    }
+    .float {
+        animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+    }
+    .star-spin {
+        animation: starSpin 1s linear infinite;
+    }
+    @keyframes starSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+}

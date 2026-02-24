@@ -1,0 +1,70 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-simple-side-scrolling-bike-game-for-kids-where-the-player-controls-a-bike-rider-that-automatically-moves-forward-the-player-taps-clicks-or-presses-the-spacebar-up-arrow-to-jump-over-obstacles-rocks-barrels-potholes-appearing-on-the-road-the-game-speeds-up-gradually-over-time-display-a-live-score-counter-that-increments-as-the-player-survives-longer",
+      "featureTitle": "Create a simple side-scrolling bike game for kids where the player controls a bike rider that automatically moves forward. The player taps/clicks or presses the spacebar/up-arrow to jump over obstacles (rocks, barrels, potholes) appearing on the road. The game speeds up gradually over time. Display a live score counter that increments as the player survives longer.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BikeGame.tsx",
+        "frontend/src/components/GameOverScreen.tsx",
+        "frontend/src/components/StartScreen.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-store-and-retrieve-the-player-s-high-score-on-the-backend-so-it-persists-across-page-reloads-display-the-high-score-on-both-the-main-game-screen-and-the-game-over-screen",
+      "featureTitle": "Store and retrieve the player's high score on the backend so it persists across page reloads. Display the high score on both the main game screen and the Game Over screen.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BikeGame.tsx",
+        "frontend/src/components/GameOverScreen.tsx",
+        "frontend/src/components/StartScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-bright-cheerful-kid-friendly-visual-theme-throughout-the-game-use-bold-primary-colors-rounded-friendly-fonts-a-sunny-outdoor-road-background-with-clouds-and-trees-and-a-cute-cartoon-style-bike-and-rider-character-all-ui-text-score-high-score-start-screen-game-over-screen-should-be-large-and-easy-to-read",
+      "featureTitle": "Apply a bright, cheerful, kid-friendly visual theme throughout the game. Use bold primary colors, rounded friendly fonts, a sunny outdoor road background with clouds and trees, and a cute cartoon-style bike and rider character. All UI text (score, high score, start screen, game over screen) should be large and easy to read.",
+      "files": [
+        "frontend/src/components/BikeGame.tsx",
+        "frontend/src/components/GameOverScreen.tsx",
+        "frontend/src/components/StartScreen.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Motoko actor that stores and updates a persistent high score, exposing `updateHighScore` and `getHighScore` endpoints.",
+  "feature_evidence.json": "Feature evidence report mapping three game features (side-scrolling gameplay, persistent high score, kid-friendly theme) to their implementing source files and test IDs.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, serving as a quick reference for the project's frontend structure.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for light and dark color themes used by shadcn-ui components.",
+  "frontend/index.html": "Minimal HTML entry point titled 'Kids Bike Game' that mounts the React app via a root div and a module script.",
+  "frontend/src/App.tsx": "Root React component managing game phase transitions between start and playing screens, syncing the backend high score on load, and persisting new high scores on game over.",
+  "frontend/src/components/BikeGame.tsx": "Canvas-based side-scrolling bike game component implementing the requestAnimationFrame game loop, jump physics, procedural obstacle spawning, collision detection, and scrolling background rendering.",
+  "frontend/src/components/GameOverScreen.tsx": "Overlay component displayed after a crash, showing the final score, high score, an optional new-record banner, and a Play Again button in a kid-friendly Bengali/English style.",
+  "frontend/src/components/StartScreen.tsx": "React component rendering the game's start screen with a sky/grass background, animated clouds, sun, high score display, instructions, and a play button.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, and invalidates dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider and useInternetIdentity hook for managing ICP Internet Identity authentication state, login, and logout via AuthClient.",
+  "frontend/src/hooks/useQueries.ts": "Exports useGetHighScore and useUpdateHighScore hooks that query and mutate the high score on the ICP backend actor using React Query.",
+  "frontend/src/index.css": "Global CSS file importing Nunito font and Tailwind directives, defining CSS custom properties for the game's color theme, and utility animations like bounce-in, wiggle, float, and star-spin.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with a kid-friendly game color palette (sky, sun, grass, road, cherry), custom font, and oklch-based CSS variable color mappings.",
+  "project_state.json": "Project state metadata describing the Kids Bike Game's implemented features (side-scrolling gameplay, persistent high score, kid-friendly theme) and required image assets."
+}

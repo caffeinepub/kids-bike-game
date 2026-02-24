@@ -1,0 +1,123 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Kids Bike Game — Simple & Fun",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a simple side-scrolling bike game with automatic forward movement, jump controls, obstacles, score tracking, and progressive difficulty",
+      "acceptanceCriteria": [
+        "Bike character moves across the screen automatically from left to right",
+        "Pressing spacebar, up-arrow, or tapping the screen makes the bike jump",
+        "Obstacles spawn from the right side and move left",
+        "Collision with an obstacle ends the game and shows a Game Over screen",
+        "Score increments each second the player survives",
+        "Game speed gradually increases over time",
+        "Player can restart the game from the Game Over screen"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BikeGame.tsx",
+          "operation": "create",
+          "description": "Create the main 2D game component implementing the side-scrolling bike game logic. Include game state management (playing, game over), animation loop using requestAnimationFrame, bike character with jump physics, obstacle spawning and collision detection, score counter that increments over time, progressive speed increases, and keyboard/touch input handlers for jump actions. Wire in the generated images: frontend/public/assets/generated/bike-rider.dim_200x150.png for the bike character, frontend/public/assets/generated/road-bg.dim_1200x400.png for the scrolling background, frontend/public/assets/generated/obstacle-rock.dim_64x64.png and frontend/public/assets/generated/obstacle-barrel.dim_64x80.png for obstacles."
+        },
+        {
+          "path": "frontend/src/components/StartScreen.tsx",
+          "operation": "create",
+          "description": "Create a welcoming start screen component with a large 'Play' button and cheerful kid-friendly copy inviting the player to begin the game. Display the high score prominently on this screen."
+        },
+        {
+          "path": "frontend/src/components/GameOverScreen.tsx",
+          "operation": "create",
+          "description": "Create a game over screen component that displays the final score, the high score, and a 'Play Again' button. Use large, easy-to-read text and cheerful visuals consistent with the kid-friendly theme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the BikeGame, StartScreen, and GameOverScreen components into the main App component. Manage game state transitions (start, playing, game over) and pass necessary props (high score, score, game state handlers) between components."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply bright, cheerful, kid-friendly global styles including vivid primary color palette, large rounded fonts for easy readability, and any common UI styling for buttons and text elements used across the game screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Persist and display the player's high score using backend storage, showing it on the game screen and Game Over screen",
+      "acceptanceCriteria": [
+        "High score is saved to the backend canister when a game ends",
+        "High score is loaded from the backend on page load",
+        "High score is visible during gameplay and on the Game Over screen",
+        "High score updates if the new score surpasses the previous record"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useHighScore.ts",
+          "operation": "create",
+          "description": "Create a custom React hook that loads the high score from the backend on mount using the getHighScore method, and provides a function to update the high score by calling updateHighScore when a new record is achieved. Manage loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Integrate the useHighScore hook to load the high score on app initialization and pass the high score value and update function down to BikeGame, StartScreen, and GameOverScreen components."
+        },
+        {
+          "path": "frontend/src/components/BikeGame.tsx",
+          "operation": "modify",
+          "description": "Display the high score during gameplay. When the game ends, compare the final score to the high score; if higher, call the update function to persist the new high score to the backend."
+        },
+        {
+          "path": "frontend/src/components/StartScreen.tsx",
+          "operation": "modify",
+          "description": "Display the high score prominently on the start screen so players can see their best performance before starting a new game."
+        },
+        {
+          "path": "frontend/src/components/GameOverScreen.tsx",
+          "operation": "modify",
+          "description": "Display both the final score and the high score on the game over screen, clearly indicating whether the player achieved a new high score."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a bright, cheerful, kid-friendly visual theme with bold colors, rounded fonts, sunny outdoor background, and cartoon-style graphics throughout the game",
+      "acceptanceCriteria": [
+        "Color palette uses vivid, cheerful primary colors (no dark or muted tones)",
+        "Fonts are large, rounded, and clearly readable for children",
+        "Background shows a road, sky, clouds, and trees scrolling past",
+        "Bike and rider have a cute cartoon appearance",
+        "Start screen has a clear 'Play' button with welcoming copy",
+        "Game Over screen clearly shows the final score and high score with a 'Play Again' button"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme to include a bright, kid-friendly color palette with vivid primary colors (e.g., sunny yellow, sky blue, grass green, cherry red). Configure font families to use large, rounded, friendly typefaces."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global typography styles using the rounded font family and large font sizes for child readability. Apply cheerful color variables and ensure all UI text elements are styled consistently."
+        },
+        {
+          "path": "frontend/src/components/BikeGame.tsx",
+          "operation": "modify",
+          "description": "Use the generated road background image (frontend/public/assets/generated/road-bg.dim_1200x400.png) as a scrolling background showing a sunny outdoor scene with sky, clouds, trees, and a flat road. Render the bike character using the generated image (frontend/public/assets/generated/bike-rider.dim_200x150.png) with cartoon styling. Render obstacles using the generated images (frontend/public/assets/generated/obstacle-rock.dim_64x64.png, frontend/public/assets/generated/obstacle-barrel.dim_64x80.png). Apply cheerful UI styles to score and high score displays."
+        },
+        {
+          "path": "frontend/src/components/StartScreen.tsx",
+          "operation": "modify",
+          "description": "Style the start screen with bright colors, large rounded fonts, and a prominent 'Play' button. Include welcoming copy appropriate for children and display the high score with cheerful visuals."
+        },
+        {
+          "path": "frontend/src/components/GameOverScreen.tsx",
+          "operation": "modify",
+          "description": "Style the game over screen with the same bright, cheerful theme. Use large, easy-to-read text to display final score and high score. Include a clearly styled 'Play Again' button."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "frontend/src/index.css": "Global styles with a bright kid-friendly OKLCH color system, Nunito font import, cheerful color tokens for sky/sun/grass/road/cherry palette, and custom game utility classes (bounce-in, wiggle, float, star-spin animations).",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Nunito game font family, vivid kid-friendly color palette (sky, sun, grass, road, cherry, orange, purple), extra border-radius tokens, and game-specific box-shadow utilities.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration — `useGetHighScore` fetches the persisted high score, `useUpdateHighScore` saves a new high score via mutation with cache invalidation.",
+  "frontend/src/components/StartScreen.tsx": "Welcoming start screen with animated clouds, sun, trees, Bengali/English instructions, high score display, and a large \"Play\" button styled with the kid-friendly theme.",
+  "frontend/src/components/GameOverScreen.tsx": "Game over overlay showing crash emoji, final score, high score, new-record banner (when applicable), and a \"Play Again\" button — all in large, cheerful Bengali/English text.",
+  "frontend/src/components/BikeGame.tsx": "Core Canvas-based side-scrolling bike game with requestAnimationFrame loop, jump physics, procedural obstacle spawning, collision detection, scrolling background with clouds/trees/road, HUD score display, and touch/keyboard input support.",
+  "frontend/src/App.tsx": "Root app component managing game phase transitions (start → playing), syncing backend high score on load, calling updateHighScore on game over, and rendering the header, main game area, and footer."
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A simple bike game for kids — easy and fun to play.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cute cartoon bike with a smiling child rider, side-view, transparent background (bike-rider.dim_200x150.png)\n- Cheerful sunny road background with blue sky, white clouds, green trees, and a flat road (road-bg.dim_1200x400.png)\n- Small rock obstacle, cartoon style, transparent background (obstacle-rock.dim_64x64.png)\n- Small wooden barrel obstacle, cartoon style, transparent background (obstacle-barrel.dim_64x80.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-simple-side-scrolling-bike-game-for-kids-where-the-player-controls-a-bike-rider-that-automatically-moves-forward-the-player-taps-clicks-or-presses-the-spacebar-up-arrow-to-jump-over-obstacles-rocks-barrels-potholes-appearing-on-the-road-the-game-speeds-up-gradually-over-time-display-a-live-score-counter-that-increments-as-the-player-survives-longer",
+      "title": "Create a simple side-scrolling bike game for kids where the player controls a bike rider that automatically moves forward. The player taps/clicks or presses the spacebar/up-arrow to jump over obstacles (rocks, barrels, potholes) appearing on the road. The game speeds up gradually over time. Display a live score counter that increments as the player survives longer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-store-and-retrieve-the-player-s-high-score-on-the-backend-so-it-persists-across-page-reloads-display-the-high-score-on-both-the-main-game-screen-and-the-game-over-screen",
+      "title": "Store and retrieve the player's high score on the backend so it persists across page reloads. Display the high score on both the main game screen and the Game Over screen.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-bright-cheerful-kid-friendly-visual-theme-throughout-the-game-use-bold-primary-colors-rounded-friendly-fonts-a-sunny-outdoor-road-background-with-clouds-and-trees-and-a-cute-cartoon-style-bike-and-rider-character-all-ui-text-score-high-score-start-screen-game-over-screen-should-be-large-and-easy-to-read",
+      "title": "Apply a bright, cheerful, kid-friendly visual theme throughout the game. Use bold primary colors, rounded friendly fonts, a sunny outdoor road background with clouds and trees, and a cute cartoon-style bike and rider character. All UI text (score, high score, start screen, game over screen) should be large and easy to read.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "gameProjectType": "2d",
+  "projectName": "Kids Bike Game",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

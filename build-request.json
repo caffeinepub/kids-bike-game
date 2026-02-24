@@ -1,0 +1,84 @@
+{
+  "kind": "build_request",
+  "title": "Kids Bike Game — Simple & Fun",
+  "projectName": "Kiddo Bike Rider",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a simple side-scrolling bike game for kids where the player controls a bike rider that automatically moves forward. The player taps/clicks or presses the spacebar/up-arrow to jump over obstacles (rocks, barrels, potholes) appearing on the road. The game speeds up gradually over time. Display a live score counter that increments as the player survives longer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Bike game",
+          "বাচ্চারা খেলার জন্য খুব সহজ ইজি গেম"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Bike character moves across the screen automatically from left to right",
+        "Pressing spacebar, up-arrow, or tapping the screen makes the bike jump",
+        "Obstacles spawn from the right side and move left",
+        "Collision with an obstacle ends the game and shows a Game Over screen",
+        "Score increments each second the player survives",
+        "Game speed gradually increases over time",
+        "Player can restart the game from the Game Over screen"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Store and retrieve the player's high score on the backend so it persists across page reloads. Display the high score on both the main game screen and the Game Over screen.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "High score is saved to the backend canister when a game ends",
+        "High score is loaded from the backend on page load",
+        "High score is visible during gameplay and on the Game Over screen",
+        "High score updates if the new score surpasses the previous record"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Apply a bright, cheerful, kid-friendly visual theme throughout the game. Use bold primary colors, rounded friendly fonts, a sunny outdoor road background with clouds and trees, and a cute cartoon-style bike and rider character. All UI text (score, high score, start screen, game over screen) should be large and easy to read.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette uses vivid, cheerful primary colors (no dark or muted tones)",
+        "Fonts are large, rounded, and clearly readable for children",
+        "Background shows a road, sky, clouds, and trees scrolling past",
+        "Bike and rider have a cute cartoon appearance",
+        "Start screen has a clear 'Play' button with welcoming copy",
+        "Game Over screen clearly shows the final score and high score with a 'Play Again' button"
+      ]
+    }
+  ],
+  "constraints": [
+    "Game controls must work with both keyboard (spacebar / up-arrow) and mouse/touch tap for mobile-friendly play",
+    "Game must be playable immediately without requiring login or account creation"
+  ],
+  "nonGoals": [
+    "Multiplayer or networked gameplay",
+    "Internet Identity / user authentication",
+    "Multiple levels or level selection",
+    "In-app purchases or monetization"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cute cartoon bike with a smiling child rider, side-view, transparent background (bike-rider.dim_200x150.png)",
+      "Cheerful sunny road background with blue sky, white clouds, green trees, and a flat road (road-bg.dim_1200x400.png)",
+      "Small rock obstacle, cartoon style, transparent background (obstacle-rock.dim_64x64.png)",
+      "Small wooden barrel obstacle, cartoon style, transparent background (obstacle-barrel.dim_64x80.png)"
+    ],
+    "edits": []
+  }
+}
